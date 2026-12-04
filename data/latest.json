@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T15:58:47.475Z",
+  "generatedAt": "2026-12-04T21:32:20.897Z",
   "items": [
     {
       "symbol": "001593",
       "name": "天弘创业板ETF联接C",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 0.9971,
-      "changePct": -0.77,
+      "date": "2026-12-04",
+      "price": 0.9547,
+      "changePct": -4.25,
       "source": "天天基金（东方财富）"
     },
     {
@@ -16,9 +16,9 @@
       "name": "天弘中证银行ETF联接C",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 1.9181,
-      "changePct": 0.03,
+      "date": "2026-12-04",
+      "price": 1.9326,
+      "changePct": 0.76,
       "source": "天天基金（东方财富）"
     },
     {
@@ -26,9 +26,9 @@
       "name": "博时黄金ETF联接C",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 2.4615,
-      "changePct": 1.58,
+      "date": "2026-12-04",
+      "price": 2.4539,
+      "changePct": -0.31,
       "source": "天天基金（东方财富）"
     },
     {
@@ -36,9 +36,9 @@
       "name": "中欧医疗健康混合A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 1.8417,
-      "changePct": 0.09,
+      "date": "2026-12-04",
+      "price": 1.8329,
+      "changePct": -0.48,
       "source": "天天基金（东方财富）"
     },
     {
@@ -46,9 +46,9 @@
       "name": "华泰柏瑞鼎利灵活配置混合A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 1.5351,
-      "changePct": 0.01,
+      "date": "2026-12-04",
+      "price": 1.5282,
+      "changePct": -0.45,
       "source": "天天基金（东方财富）"
     },
     {
@@ -56,9 +56,9 @@
       "name": "易方达中盘成长混合",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 2.4886,
-      "changePct": -0.53,
+      "date": "2026-12-04",
+      "price": 2.4161,
+      "changePct": -2.91,
       "source": "天天基金（东方财富）"
     },
     {
@@ -66,9 +66,9 @@
       "name": "易方达中概互联网ETF联接(QDII)A(人民币份额)",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-02",
-      "price": 0.7007,
-      "changePct": -1.03,
+      "date": "2026-12-03",
+      "price": 0.6939,
+      "changePct": -0.97,
       "source": "天天基金（东方财富）"
     },
     {
@@ -76,9 +76,9 @@
       "name": "广发纳斯达克100ETF联接(QDII)C",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-02",
-      "price": 7.3344,
-      "changePct": -0.53,
+      "date": "2026-12-03",
+      "price": 7.3976,
+      "changePct": 0.86,
       "source": "天天基金（东方财富）"
     },
     {
@@ -86,9 +86,9 @@
       "name": "华夏房地产ETF联接A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 0.5142,
-      "changePct": 0.21,
+      "date": "2026-12-04",
+      "price": 0.5032,
+      "changePct": -2.14,
       "source": "天天基金（东方财富）"
     },
     {
@@ -96,9 +96,9 @@
       "name": "广发双债添利债券E",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 1.2099,
-      "changePct": 0.08,
+      "date": "2026-12-04",
+      "price": 1.2101,
+      "changePct": 0.02,
       "source": "天天基金（东方财富）"
     },
     {
@@ -106,9 +106,9 @@
       "name": "东方阿尔法优势产业混合A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 2.0194,
-      "changePct": -0.14,
+      "date": "2026-12-04",
+      "price": 1.888,
+      "changePct": -6.51,
       "source": "天天基金（东方财富）"
     },
     {
@@ -116,9 +116,9 @@
       "name": "天弘中证农业主题ETF联接C",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 0.7054,
-      "changePct": -0.1,
+      "date": "2026-12-04",
+      "price": 0.7052,
+      "changePct": -0.03,
       "source": "天天基金（东方财富）"
     },
     {
@@ -126,9 +126,9 @@
       "name": "招商中证白酒指数C",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 0.5873,
-      "changePct": 0.14,
+      "date": "2026-12-04",
+      "price": 0.6022,
+      "changePct": 2.54,
       "source": "天天基金（东方财富）"
     },
     {
@@ -136,9 +136,9 @@
       "name": "银华集成电路混合C",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 2.4744,
-      "changePct": -0.91,
+      "date": "2026-12-04",
+      "price": 2.4577,
+      "changePct": -0.67,
       "source": "天天基金（东方财富）"
     },
     {
@@ -146,9 +146,9 @@
       "name": "天弘中证细分化工产业主题ETF联接A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 0.7288,
-      "changePct": 0.83,
+      "date": "2026-12-04",
+      "price": 0.7016,
+      "changePct": -3.73,
       "source": "天天基金（东方财富）"
     },
     {
@@ -156,9 +156,9 @@
       "name": "长盛航天海工装备灵活配置混合C",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 1.2342,
-      "changePct": 0.34,
+      "date": "2026-12-04",
+      "price": 1.177,
+      "changePct": -4.63,
       "source": "天天基金（东方财富）"
     },
     {
@@ -166,9 +166,9 @@
       "name": "国泰有色金属矿业ETF联接A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 1.3584,
-      "changePct": 0.66,
+      "date": "2026-12-04",
+      "price": 1.304,
+      "changePct": -4,
       "source": "天天基金（东方财富）"
     },
     {
@@ -186,9 +186,9 @@
       "name": "永赢睿信混合A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 1.7416,
-      "changePct": 0.13,
+      "date": "2026-12-04",
+      "price": 1.7078,
+      "changePct": -1.94,
       "source": "天天基金（东方财富）"
     },
     {
@@ -196,9 +196,9 @@
       "name": "中欧中证芯片产业指数C",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 2.5401,
-      "changePct": -1.47,
+      "date": "2026-12-04",
+      "price": 2.4866,
+      "changePct": -2.11,
       "source": "天天基金（东方财富）"
     },
     {
@@ -206,9 +206,9 @@
       "name": "华夏中证装备产业ETF联接A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 1.0733,
-      "changePct": -0.07,
+      "date": "2026-12-04",
+      "price": 1.0486,
+      "changePct": -2.3,
       "source": "天天基金（东方财富）"
     },
     {
@@ -216,9 +216,9 @@
       "name": "富国国证通用航空产业ETF联接C",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 0.7749,
-      "changePct": 0.89,
+      "date": "2026-12-04",
+      "price": 0.7545,
+      "changePct": -2.63,
       "source": "天天基金（东方财富）"
     },
     {
@@ -230,10 +230,10 @@
         "ETF-SP500"
       ],
       "benchmark": false,
-      "date": "2026-12-03",
-      "price": 2.016,
-      "prevClose": 1.992,
-      "changePct": 1.2,
+      "date": "2026-12-04",
+      "price": 1.987,
+      "prevClose": 2.016,
+      "changePct": -1.44,
       "source": "东方财富行情"
     },
     {
@@ -245,10 +245,10 @@
         "ETF-TOUR"
       ],
       "benchmark": false,
-      "date": "2026-12-03",
-      "price": 0.52,
+      "date": "2026-12-04",
+      "price": 0.516,
       "prevClose": 0.52,
-      "changePct": 0,
+      "changePct": -0.77,
       "source": "东方财富行情"
     },
     {
@@ -256,9 +256,9 @@
       "name": "富国中证煤炭指数(LOF)A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 2.099,
-      "changePct": -0.38,
+      "date": "2026-12-04",
+      "price": 2.059,
+      "changePct": -1.91,
       "source": "天天基金（东方财富）"
     },
     {
@@ -266,9 +266,9 @@
       "name": "中欧新蓝筹灵活配置混合A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 2.7208,
-      "changePct": -0.82,
+      "date": "2026-12-04",
+      "price": 2.6727,
+      "changePct": -1.77,
       "source": "天天基金（东方财富）"
     },
     {
@@ -276,9 +276,9 @@
       "name": "招商上证消费80ETF联接A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-03",
-      "price": 1.8925,
-      "changePct": 0.34,
+      "date": "2026-12-04",
+      "price": 1.8997,
+      "changePct": 0.38,
       "source": "天天基金（东方财富）"
     },
     {
@@ -286,9 +286,9 @@
       "name": "华宝海外科技股票(QDII-FOF-LOF)A",
       "instrument": "otc-fund",
       "market": "场外基金",
-      "date": "2026-12-02",
-      "price": 2.1332,
-      "changePct": 0.66,
+      "date": "2026-12-03",
+      "price": 2.1475,
+      "changePct": 0.67,
       "source": "天天基金（东方财富）"
     },
     {
@@ -297,10 +297,10 @@
       "instrument": "etf",
       "market": "A股ETF",
       "benchmark": true,
-      "date": "2026-12-03",
-      "price": 4.129,
-      "prevClose": 4.151,
-      "changePct": -0.53,
+      "date": "2026-12-04",
+      "price": 4.08,
+      "prevClose": 4.129,
+      "changePct": -1.19,
       "source": "东方财富行情"
     }
   ]
